@@ -1,0 +1,22 @@
+
+<!-- This organizes the webpage-->
+<!DOCTYPE html> <!-- Tells browser this is an html file-->
+<html>          <!-- Root container for webpage, start of webpage-->
+<head>
+    <title>AI Chatbot</title>   <!-- Sets the browser tab name-->
+    <link rel="stylesheet" href="/static/style.css">  <!-- Connects our CSS file so everything looks nice-->
+</head>
+<body>          <!-- This is the start of everything the user can see-->
+    <div class="chat-container">        <!-- Create a container/box for the whole chatbot, allows CSS to style whole chat bot-->
+        <h1>My Chatbot</h1>             <!-- Shows the big title on the page-->
+
+        <div id="chatBox"></div>        <!-- This is empty chat area, which we later add messages to it-->
+
+        <input id="messageInput" type="text" placeholder="Type a message">    <!-- Creates the textbox where the user writes-->
+        <button onclick="sendMessage()">Send</button>                         <!-- Creates the send button, when button clicked run JavaScript function sendMessage()-->
+
+    </div>
+
+    <script src="/static/script.js"></script>  <!-- Connects JavaScript file for button to work-->
+</body>
+</html>

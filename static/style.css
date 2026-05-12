@@ -1,0 +1,47 @@
+body {                                  /* Style the whole webpage */
+    font-family: Arial, sans-serif;     /* Change text font */
+    background-color: #f4f4f4;        /* Set webpage background color */
+    display: flex;                      /* Use flexbot layout system, for easy alignment */
+    justify-content: center;            /* Centers chatbot horizontally */
+    padding-top: 50px;                  /* Push chatbot down from the top */
+}
+
+.chat-container {                       /* '.' means class styles element with (class="chat-container")  */
+    background: white;                /* Makes chatbot box white */
+    width: 400px;                       /* Chatbot width  */
+    padding: 20px;                      /* Spacing inside container */
+    border-radius: 10px;                /* Rounded corners */
+}
+
+#chatBox {                              /* # means ID this styles to id="chatBox" */
+    height: 300px;                      /* Fixed chat area height */
+    overflow-y: auto;                   /* Adds scrowling if messages overflow */
+    border: 1px solid #ccc;           /* Outline around chat area */
+    padding: 10px;                      /* Spacing inside chatbox */
+    margin-bottom: 10px;                /* Spacing below chatbox */
+}
+
+input {                                 /* Styles all input elements */
+    width: 75%;                         /* Textbox width */
+    padding: 10px;                      /* Space inside textbox */
+}
+
+button {                                /* Styles all buttons */
+    padding: 10px;                      /* Spacing inside buttons */
+}
+
+.message {                              /* Styles all messages */
+    padding: 10px;                      /* Spacing between message bubble */
+    margin: 8px 0;                      /* Spacing between messages */
+    border-radius: 10px;                /* Rounded message bubbles */
+}
+
+.user-message {                         /* Styles only user messages */
+    background-color: #dbeafe;        /* User bubble color */
+    text-align: right;                  /* Align user text right */
+}
+
+.bot-message {                          /* Styles only bot messages */
+    background-color: #e5e7eb;        /* Bot bubble color */
+    text-align: left;                   /* Align bots text left */
+}
